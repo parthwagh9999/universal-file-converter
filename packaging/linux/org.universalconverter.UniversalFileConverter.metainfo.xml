@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.universalconverter.UniversalFileConverter</id>
+  <name>Universal File Converter</name>
+  <summary>Local-first, fidelity-preserving universal file converter</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>AGPL-3.0-or-later</project_license>
+  <description>
+    <p>
+      Universal File Converter is an open-source, offline desktop application for
+      inspecting, validating, and converting documents, spreadsheets, presentations,
+      ebooks, raster and RAW images, vector graphics, audio, video, subtitles,
+      archives, structured data, databases, fonts, 3D meshes, CAD, and GIS files.
+    </p>
+    <p>
+      Zero telemetry, original-file immutability, explicit fidelity classifications,
+      and security hardening against malformed files, zip-bombs, and untrusted payloads.
+    </p>
+  </description>
+  <launchable type="desktop-id">org.universalconverter.UniversalFileConverter.desktop</launchable>
+  <content_rating type="oars-1.1" />
+  <releases>
+    <release version="1.0.0" date="2026-12-18">
+      <description>
+        <p>Initial 1.0.0 release.</p>
+      </description>
+    </release>
+  </releases>
+</component>

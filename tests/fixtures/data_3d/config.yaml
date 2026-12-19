@@ -1,0 +1,15 @@
+service: converter
+version: 1
+items:
+- id: 1
+  name: Alice
+  score: 95.5
+  active: true
+- id: 2
+  name: Bob
+  score: 88.0
+  active: false
+- id: 3
+  name: Carol
+  score: 91.25
+  active: true

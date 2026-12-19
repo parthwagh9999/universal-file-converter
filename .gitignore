@@ -1,0 +1,49 @@
+# Virtual environments & dependency stamps
+.venv/
+venv/
+env/
+.deps_stamp
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+
+# Test, lint & coverage artifacts
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+junit.xml
+
+# Packaging & build outputs
+build/
+dist/
+*.spec.bak
+wheels/
+
+# Logs & local runtime state (keep repo clean of user data)
+logs/
+*.log
+*.db
+*.sqlite
+*.sqlite3
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Keep showcase screenshots and test fixtures explicitly tracked
+!docs/screenshots/
+!docs/screenshots/*.png

@@ -1,0 +1,164 @@
+name: CI & Cross-Platform Release
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  test:
+    name: Test (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.13
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: 'pip'
+
+      - name: Install Linux Qt & media system packages
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libxcb-cursor0 libegl1 libgl1 libxkbcommon-x11-0 ffmpeg p7zip-full
+
+      - name: Install macOS optional media/archive tools
+        if: runner.os == 'macOS'
+        run: |
+          brew install ffmpeg p7zip
+
+      - name: Install Windows optional media/archive tools
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          choco install ffmpeg 7zip -y --no-progress
+
+      - name: Install pinned Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Syntax check launcher scripts
+        if: runner.os != 'Windows'
+        run: |
+          bash -n run.sh
+          bash -n run.command
+          bash -n packaging/linux/build_appimage.sh
+          bash -n packaging/macos/build_dmg.sh
+
+      - name: Run full pytest suite (offscreen Qt)
+        env:
+          QT_QPA_PLATFORM: offscreen
+        run: |
+          pytest -v
+
+  package:
+    name: Build Unsigned Bundle (${{ matrix.os }})
+    needs: test
+    if: startsWith(github.ref, 'refs/tags/v') || github.event_name == 'workflow_dispatch'
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            spec: packaging/windows.spec
+            artifact: universal-file-converter-windows-x64-unsigned
+          - os: ubuntu-latest
+            spec: packaging/linux.spec
+            artifact: universal-file-converter-linux-x64-unsigned
+          - os: macos-latest
+            spec: packaging/macos.spec
+            artifact: universal-file-converter-macos-unsigned
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.13
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: 'pip'
+
+      - name: Install Linux Qt system packages
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libxcb-cursor0 libegl1 libgl1 libxkbcommon-x11-0
+
+      - name: Install pinned Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Build PyInstaller distribution
+        run: |
+          pyinstaller --noconfirm ${{ matrix.spec }}
+
+      - name: Package Windows archive (unsigned)
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          mkdir dist/release -Force | Out-Null
+          Compress-Archive -Path "dist/UniversalFileConverter" -DestinationPath "dist/release/UniversalFileConverter-win64-unsigned.zip" -Force
+          Get-FileHash "dist/release/UniversalFileConverter-win64-unsigned.zip" -Algorithm SHA256 | ForEach-Object { "$($_.Hash.ToLower())  UniversalFileConverter-win64-unsigned.zip" } | Out-File -Encoding ascii "dist/release/SHA256SUMS-windows.txt"
+
+      - name: Package Linux tarball (unsigned)
+        if: runner.os == 'Linux'
+        run: |
+          mkdir -p dist/release
+          tar -C dist -czf dist/release/UniversalFileConverter-linux-x64-unsigned.tar.gz universal-file-converter
+          (cd dist/release && sha256sum UniversalFileConverter-linux-x64-unsigned.tar.gz > SHA256SUMS-linux.txt)
+
+      - name: Package macOS DMG (unsigned / un-notarized)
+        if: runner.os == 'macOS'
+        run: |
+          chmod +x packaging/macos/build_dmg.sh
+          ./packaging/macos/build_dmg.sh
+          mkdir -p dist/release
+          cp dist/installers/*.dmg dist/release/
+          (cd dist/release && shasum -a 256 *.dmg > SHA256SUMS-macos.txt)
+
+      - name: Upload release bundle artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.artifact }}
+          path: dist/release/*
+
+  release:
+    name: Create GitHub Release (Unsigned Artifacts)
+    needs: package
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download all artifacts
+        uses: actions/download-artifact@v4
+        with:
+          path: release-assets
+          merge-multiple: true
+
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          generate_release_notes: true
+          body: |
+            ### Verification & Signing Notice
+            - These builds are **unsigned and un-notarized** open-source CI artifacts.
+            - Verify SHA-256 checksums (`SHA256SUMS-*.txt`) before executing.
+            - On Windows, SmartScreen may warn for unsigned executables; on macOS, Gatekeeper may require explicit user approval for unsigned/un-notarized bundles.
+          files: release-assets/*

@@ -1,0 +1,75 @@
+{
+  "fonts": {
+    "ttf": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\fonts\\synthetic.ttf",
+    "woff2": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\fonts\\synthetic.woff2",
+    "otf": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\fonts\\synthetic.otf"
+  },
+  "docs": {
+    "pdf": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\docs\\sample.pdf",
+    "docx": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\docs\\sample.docx",
+    "missing_font_docx": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\docs\\missing_font.docx",
+    "xlsx": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\docs\\sample.xlsx",
+    "pptx": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\docs\\sample.pptx",
+    "odt": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\docs\\sample.odt",
+    "epub": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\docs\\sample.epub",
+    "md": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\docs\\sample.md",
+    "html": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\docs\\sample.html",
+    "txt": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\docs\\sample.txt",
+    "csv": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\docs\\sample.csv",
+    "tsv": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\docs\\sample.tsv",
+    "rtf": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\docs\\sample.rtf",
+    "xml": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\docs\\sample.xml"
+  },
+  "media": {
+    "transparent_png": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\media\\transparent.png",
+    "animated_gif": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\media\\animated.gif",
+    "animated_webp": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\media\\animated.webp",
+    "multipage_tiff": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\media\\multipage.tiff",
+    "photo_exif_jpg": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\media\\photo_exif.jpg",
+    "svg": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\media\\sample.svg",
+    "srt": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\media\\sample_subs.srt",
+    "vtt": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\media\\sample_subs.vtt",
+    "ass": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\media\\sample_subs.ass",
+    "wav": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\media\\stereo_48k.wav",
+    "flac": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\media\\tagged.flac",
+    "mkv": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\media\\multistream.mkv",
+    "mp4": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\media\\multistream.mp4"
+  },
+  "archives": {
+    "nested_zip": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\archives\\nested.zip",
+    "tar": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\archives\\sample.tar",
+    "tar_gz": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\archives\\sample.tar.gz",
+    "tar_bz2": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\archives\\sample.tar.bz2",
+    "tar_xz": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\archives\\sample.tar.xz",
+    "7z": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\archives\\sample.7z"
+  },
+  "data_3d": {
+    "stl": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\data_3d\\cube.stl",
+    "obj": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\data_3d\\cube.obj",
+    "glb": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\data_3d\\cube.glb",
+    "ply": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\data_3d\\cube.ply",
+    "off": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\data_3d\\cube.off",
+    "dxf": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\data_3d\\drawing.dxf",
+    "geojson": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\data_3d\\points.geojson",
+    "json": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\data_3d\\records.json",
+    "yaml": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\data_3d\\config.yaml",
+    "toml": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\data_3d\\settings.toml",
+    "parquet": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\data_3d\\table.parquet",
+    "sqlite": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\data_3d\\sample.sqlite",
+    "vcf": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\data_3d\\contact.vcf",
+    "ics": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\data_3d\\event.ics",
+    "eml": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\data_3d\\message.eml"
+  },
+  "malformed": {
+    "png_as_jpg": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\malformed\\png_named_as.jpg",
+    "pdf_as_txt": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\malformed\\pdf_named_as.txt",
+    "jpg_as_png": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\malformed\\jpeg_named_as.png",
+    "corrupted_pdf": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\malformed\\corrupted.pdf",
+    "corrupted_png": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\malformed\\corrupted.png",
+    "corrupted_zip": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\malformed\\corrupted.zip",
+    "empty_bin": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\malformed\\empty.bin",
+    "random_dat": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\malformed\\random_garbage.dat",
+    "dangerous_svg": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\malformed\\dangerous.svg",
+    "sample_pkl": "H:\\google antigravity\\All in one file converter\\tests\\fixtures\\malformed\\sample.pkl"
+  }
+}

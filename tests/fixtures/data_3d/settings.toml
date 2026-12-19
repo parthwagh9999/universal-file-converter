@@ -1,0 +1,4 @@
+[app]
+name = "converter"
+threads = 4
+lossless = true

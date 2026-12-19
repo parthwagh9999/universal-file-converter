@@ -1,0 +1,7 @@
+1
+00:00:00,100 --> 00:00:00,700
+First subtitle cue
+
+2
+00:00:00,800 --> 00:00:01,400
+Second subtitle cue

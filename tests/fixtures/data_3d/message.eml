@@ -1,0 +1,8 @@
+From: sender@example.org
+To: receiver@example.org
+Subject: Synthetic Test Email
+Date: Fri, 18 Dec 2026 12:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Hello from synthetic EML fixture.

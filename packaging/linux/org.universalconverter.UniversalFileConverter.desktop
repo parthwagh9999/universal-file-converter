@@ -1,0 +1,14 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Universal File Converter
+GenericName=Local File Converter
+Comment=Open-source, local-first, fidelity-preserving universal file converter
+Exec=universal-file-converter %F
+Icon=org.universalconverter.UniversalFileConverter
+Terminal=false
+Categories=Utility;Office;Graphics;AudioVideo;
+StartupNotify=true
+StartupWMClass=universal-file-converter
+MimeType=application/pdf;image/png;image/jpeg;image/webp;image/tiff;image/svg+xml;audio/flac;audio/mpeg;video/mp4;video/x-matroska;application/zip;
+Keywords=convert;pdf;image;audio;video;archive;3d;font;offline;

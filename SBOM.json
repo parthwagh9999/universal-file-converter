@@ -1,0 +1,2854 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:c849c919-e21a-45f2-a425-c1cb00d683a4",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-18T13:53:19Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "universal-file-converter-sbom-generator",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "bom-ref": "pkg:pypi/universal-file-converter@1.0.0",
+      "name": "Universal File Converter",
+      "version": "1.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "AGPL-3.0-or-later"
+          }
+        }
+      ],
+      "description": "Open-source, local-first, fidelity-preserving cross-platform Universal File Converter"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/altgraph@0.17.5",
+      "name": "altgraph",
+      "version": "0.17.5",
+      "purl": "pkg:pypi/altgraph@0.17.5",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "Python graph (network) package",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://altgraph.readthedocs.io"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/attrs@26.1.0",
+      "name": "attrs",
+      "version": "26.1.0",
+      "purl": "pkg:pypi/attrs@26.1.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "Classes Without Boilerplate",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.attrs.org/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/av@19.1.0",
+      "name": "av",
+      "version": "19.1.0",
+      "purl": "pkg:pypi/av@19.1.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "description": "Pythonic bindings for FFmpeg's libraries.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/PyAV-Org/PyAV/issues"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/backports.zstd@1.9.0",
+      "name": "backports.zstd",
+      "version": "1.9.0",
+      "purl": "pkg:pypi/backports.zstd@1.9.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "PSF-2.0"
+          }
+        }
+      ],
+      "description": "Backport of compression.zstd",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/rogdham/backports.zstd"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/beautifulsoup4@4.15.0",
+      "name": "beautifulsoup4",
+      "version": "4.15.0",
+      "purl": "pkg:pypi/beautifulsoup4@4.15.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "Screen-scraping library",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.crummy.com/software/BeautifulSoup/bs4/download/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/brotli@1.2.1",
+      "name": "brotli",
+      "version": "1.2.1",
+      "purl": "pkg:pypi/brotli@1.2.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "Python bindings for the Brotli compression library",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/google/brotli"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/certifi@2026.11.20",
+      "name": "certifi",
+      "version": "2026.11.20",
+      "purl": "pkg:pypi/certifi@2026.11.20",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MPL-2.0"
+          }
+        }
+      ],
+      "description": "Python package for providing Mozilla's CA Bundle.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/certifi/python-certifi"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/cffi@2.1.1",
+      "name": "cffi",
+      "version": "2.1.1",
+      "purl": "pkg:pypi/cffi@2.1.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT-0"
+          }
+        }
+      ],
+      "description": "Foreign Function Interface for Python calling C code.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://cffi.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/cftime@1.6.7",
+      "name": "cftime",
+      "version": "1.6.7",
+      "purl": "pkg:pypi/cftime@1.6.7",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "Time-handling functionality from netcdf4-python"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/chardet@7.7.0",
+      "name": "chardet",
+      "version": "7.7.0",
+      "purl": "pkg:pypi/chardet@7.7.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "0BSD"
+          }
+        }
+      ],
+      "description": "Universal character encoding detector",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/chardet/chardet"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/charset-normalizer@3.5.3",
+      "name": "charset-normalizer",
+      "version": "3.5.3",
+      "purl": "pkg:pypi/charset-normalizer@3.5.3",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "The Real First Universal Charset Detector. Open, modern and actively maintained alternative to Chardet.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/jawah/charset_normalizer/blob/master/CHANGELOG.md"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/click@8.5.1",
+      "name": "click",
+      "version": "8.5.1",
+      "purl": "pkg:pypi/click@8.5.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "description": "Composable command line interface toolkit",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://click.palletsprojects.com/page/changes/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/click-plugins@1.1.1.2",
+      "name": "click-plugins",
+      "version": "1.1.1.2",
+      "purl": "pkg:pypi/click-plugins@1.1.1.2",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "description": "An extension module for click to enable registering CLI commands via setuptools entry-points.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/click-contrib/click-plugins"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/cligj@0.7.2",
+      "name": "cligj",
+      "version": "0.7.2",
+      "purl": "pkg:pypi/cligj@0.7.2",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "description": "Click params for commmand line interfaces to GeoJSON",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/mapbox/cligj"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/colorama@0.4.6",
+      "name": "colorama",
+      "version": "0.4.6",
+      "purl": "pkg:pypi/colorama@0.4.6",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "description": "Cross-platform colored terminal text.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/tartley/colorama"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/cryptography@51.0.1",
+      "name": "cryptography",
+      "version": "51.0.1",
+      "purl": "pkg:pypi/cryptography@51.0.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "description": "cryptography is a package which provides cryptographic recipes and primitives to Python developers.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://cryptography.io/en/latest/changelog/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/cssselect2@0.10.1",
+      "name": "cssselect2",
+      "version": "0.10.1",
+      "purl": "pkg:pypi/cssselect2@0.10.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "description": "CSS selectors for Python ElementTree",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Kozea/cssselect2/releases"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/darkdetect@0.8.0",
+      "name": "darkdetect",
+      "version": "0.8.0",
+      "purl": "pkg:pypi/darkdetect@0.8.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "description": "Detect OS Dark Mode from Python",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://github.com/albertosottile/darkdetect"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/defusedxml@0.7.1",
+      "name": "defusedxml",
+      "version": "0.7.1",
+      "purl": "pkg:pypi/defusedxml@0.7.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "PSF-2.0"
+          }
+        }
+      ],
+      "description": "XML bomb protection for Python stdlib modules",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/tiran/defusedxml"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/ebooklib@0.21",
+      "name": "EbookLib",
+      "version": "0.21",
+      "purl": "pkg:pypi/ebooklib@0.21",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "AGPL-3.0-or-later"
+          }
+        }
+      ],
+      "description": "Ebook library which can handle EPUB2/EPUB3 format",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/aerkalov/ebooklib"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/et_xmlfile@2.0.0",
+      "name": "et_xmlfile",
+      "version": "2.0.0",
+      "purl": "pkg:pypi/et_xmlfile@2.0.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "An implementation of lxml.xmlfile for the standard library",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://foss.heptapod.net/openpyxl/et_xmlfile"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/ezdxf@1.4.5",
+      "name": "ezdxf",
+      "version": "1.4.5",
+      "purl": "pkg:pypi/ezdxf@1.4.5",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "A Python package to create/manipulate DXF drawings.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/mozman/ezdxf"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/fastavro@1.14.0",
+      "name": "fastavro",
+      "version": "1.14.0",
+      "purl": "pkg:pypi/fastavro@1.14.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "Fast read/write of AVRO files",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/fastavro/fastavro"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/fastjsonschema@2.22.3",
+      "name": "fastjsonschema",
+      "version": "2.22.3",
+      "purl": "pkg:pypi/fastjsonschema@2.22.3",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "description": "Fastest Python implementation of JSON schema",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/horejsek/python-fastjsonschema"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/fiona@1.10.1",
+      "name": "fiona",
+      "version": "1.10.1",
+      "purl": "pkg:pypi/fiona@1.10.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "description": "Fiona reads and writes spatial data files",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://fiona.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/flatbuffers@26.12.11",
+      "name": "flatbuffers",
+      "version": "26.12.11",
+      "purl": "pkg:pypi/flatbuffers@26.12.11",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "description": "The FlatBuffers serialization format for Python",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://google.github.io/flatbuffers/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/fonttools@4.69.1",
+      "name": "fonttools",
+      "version": "4.69.1",
+      "purl": "pkg:pypi/fonttools@4.69.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "Tools to manipulate font files",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://github.com/fonttools/fonttools"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/geopandas@1.2.1",
+      "name": "geopandas",
+      "version": "1.2.1",
+      "purl": "pkg:pypi/geopandas@1.2.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "description": "Geographic pandas extensions",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://geopandas.org"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/h5py@3.16.0",
+      "name": "h5py",
+      "version": "3.16.0",
+      "purl": "pkg:pypi/h5py@3.16.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "description": "Read and write HDF5 files from Python",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.h5py.org/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/icalendar@7.3.3",
+      "name": "icalendar",
+      "version": "7.3.3",
+      "purl": "pkg:pypi/icalendar@7.3.3",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-2-Clause"
+          }
+        }
+      ],
+      "description": "RFC 5545 compatible parser and generator of iCalendar files",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://icalendar.readthedocs.io/en/stable/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/imageio@2.38.2",
+      "name": "ImageIO",
+      "version": "2.38.2",
+      "purl": "pkg:pypi/imageio@2.38.2",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-2-Clause"
+          }
+        }
+      ],
+      "description": "Read and write images and video across all major formats. Supports scientific and volumetric data.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/imageio/imageio"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/inflate64@1.0.4",
+      "name": "inflate64",
+      "version": "1.0.4",
+      "purl": "pkg:pypi/inflate64@1.0.4",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "description": "deflate64 compression/decompression library",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/miurahr/inflate64"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/iniconfig@2.3.1",
+      "name": "iniconfig",
+      "version": "2.3.1",
+      "purl": "pkg:pypi/iniconfig@2.3.1",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "brain-dead simple config-ini parsing",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/pytest-dev/iniconfig"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/jsonschema@4.26.0",
+      "name": "jsonschema",
+      "version": "4.26.0",
+      "purl": "pkg:pypi/jsonschema@4.26.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "An implementation of JSON Schema validation for Python",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/python-jsonschema/jsonschema"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/jsonschema-specifications@2025.9.1",
+      "name": "jsonschema-specifications",
+      "version": "2025.9.1",
+      "purl": "pkg:pypi/jsonschema-specifications@2025.9.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "The JSON Schema meta-schemas and vocabularies, exposed as a Registry",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://jsonschema-specifications.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/jupyter_core@5.9.1",
+      "name": "jupyter_core",
+      "version": "5.9.1",
+      "purl": "pkg:pypi/jupyter_core@5.9.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "description": "Jupyter core package. A base package on which Jupyter projects rely.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://jupyter.org"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/lxml@6.2.1",
+      "name": "lxml",
+      "version": "6.2.1",
+      "purl": "pkg:pypi/lxml@6.2.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "description": "Powerful and Pythonic XML processing library combining libxml2/libxslt with the ElementTree API.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://lxml.de/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/markdown@3.11.4",
+      "name": "Markdown",
+      "version": "3.11.4",
+      "purl": "pkg:pypi/markdown@3.11.4",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "description": "Python implementation of John Gruber's Markdown.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://Python-Markdown.github.io/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/multivolumefile@0.2.3",
+      "name": "multivolumefile",
+      "version": "0.2.3",
+      "purl": "pkg:pypi/multivolumefile@0.2.3",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "description": "multi volume file wrapper library",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/miurahr/multivolume"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/mutagen@1.48.1",
+      "name": "mutagen",
+      "version": "1.48.1",
+      "purl": "pkg:pypi/mutagen@1.48.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "description": "read and write audio tags for many formats",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://mutagen.readthedocs.io"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/narwhals@2.31.0",
+      "name": "narwhals",
+      "version": "2.31.0",
+      "purl": "pkg:pypi/narwhals@2.31.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "Extremely lightweight compatibility layer between dataframe libraries",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/narwhals-dev/narwhals"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/nbformat@5.11.1",
+      "name": "nbformat",
+      "version": "5.11.1",
+      "purl": "pkg:pypi/nbformat@5.11.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "description": "The Jupyter Notebook format",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://jupyter.org"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/netcdf4@1.7.5.1.post1",
+      "name": "netCDF4",
+      "version": "1.7.5.1.post1",
+      "purl": "pkg:pypi/netcdf4@1.7.5.1.post1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "Provides an object-oriented python interface to the netCDF version 4 library",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://unidata.github.io/netcdf4-python/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/networkx@3.7",
+      "name": "networkx",
+      "version": "3.7",
+      "purl": "pkg:pypi/networkx@3.7",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "description": "Python package for creating and manipulating graphs and networks",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://networkx.org/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/numpy@2.5.5",
+      "name": "numpy",
+      "version": "2.5.5",
+      "purl": "pkg:pypi/numpy@2.5.5",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "description": "Fundamental package for array computing in Python",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://numpy.org"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/odfpy@1.4.1",
+      "name": "odfpy",
+      "version": "1.4.1",
+      "purl": "pkg:pypi/odfpy@1.4.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "description": "Python API and tools to manipulate OpenDocument files",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/eea/odfpy"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/onnxruntime@1.32.0",
+      "name": "onnxruntime",
+      "version": "1.32.0",
+      "purl": "pkg:pypi/onnxruntime@1.32.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "ONNX Runtime is a runtime accelerator for Machine Learning models",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://onnxruntime.ai"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/openpyxl@3.1.5",
+      "name": "openpyxl",
+      "version": "3.1.5",
+      "purl": "pkg:pypi/openpyxl@3.1.5",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "A Python library to read/write Excel 2010 xlsx/xlsm files",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://openpyxl.readthedocs.io"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/packaging@26.4",
+      "name": "packaging",
+      "version": "26.4",
+      "purl": "pkg:pypi/packaging@26.4",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0 OR BSD-2-Clause"
+          }
+        }
+      ],
+      "description": "Core utilities for Python packages",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://packaging.pypa.io/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pandas@3.1.2",
+      "name": "pandas",
+      "version": "3.1.2",
+      "purl": "pkg:pypi/pandas@3.1.2",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "description": "Powerful data structures for data analysis, time series, and statistics",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pandas.pydata.org"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pefile@2024.8.26",
+      "name": "pefile",
+      "version": "2024.8.26",
+      "purl": "pkg:pypi/pefile@2024.8.26",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "Python PE parsing module",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/erocarrera/pefile"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/piexif@1.1.3",
+      "name": "piexif",
+      "version": "1.1.3",
+      "purl": "pkg:pypi/piexif@1.1.3",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "To simplify exif manipulations with python. Writing, reading, and more...",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/hMatoba/Piexif"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pikepdf@10.18.5",
+      "name": "pikepdf",
+      "version": "10.18.5",
+      "purl": "pkg:pypi/pikepdf@10.18.5",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MPL-2.0"
+          }
+        }
+      ],
+      "description": "Read, write, repair, and transform PDFs in Python, powered by qpdf",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pikepdf.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pillow@13.0.0",
+      "name": "pillow",
+      "version": "13.0.0",
+      "purl": "pkg:pypi/pillow@13.0.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "HPND"
+          }
+        }
+      ],
+      "description": "Python Imaging Library (fork)",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pillow.readthedocs.io/en/stable/releasenotes/index.html"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pillow-avif-plugin@1.6.0",
+      "name": "pillow-avif-plugin",
+      "version": "1.6.0",
+      "purl": "pkg:pypi/pillow-avif-plugin@1.6.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "A pillow plugin that adds avif support via libavif",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/fdintino/pillow-avif-plugin/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pillow-jxl-plugin@1.3.8",
+      "name": "pillow-jxl-plugin",
+      "version": "1.3.8",
+      "purl": "pkg:pypi/pillow-jxl-plugin@1.3.8",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-3.0-or-later"
+          }
+        }
+      ],
+      "description": "Pillow plugin for JPEG-XL, using Rust for bindings.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Isotr0py/pillow-jpegxl-plugin/issues"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pillow_heif@1.9.0",
+      "name": "pillow_heif",
+      "version": "1.9.0",
+      "purl": "pkg:pypi/pillow_heif@1.9.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "description": "Python interface for libheif library",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/bigcat88/pillow_heif"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pip@26.2.1",
+      "name": "pip",
+      "version": "26.2.1",
+      "purl": "pkg:pypi/pip@26.2.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "The PyPA recommended tool for installing Python packages.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pip.pypa.io/en/stable/news/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/platformdirs@4.16.0",
+      "name": "platformdirs",
+      "version": "4.16.0",
+      "purl": "pkg:pypi/platformdirs@4.16.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "A small Python package for determining appropriate platform-specific dirs, e.g. a `user data dir`.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://platformdirs.readthedocs.io/en/latest/changelog.html"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pluggy@1.7.0",
+      "name": "pluggy",
+      "version": "1.7.0",
+      "purl": "pkg:pypi/pluggy@1.7.0",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "plugin and hook calling mechanisms for python",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/pytest-dev/pluggy"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/protobuf@7.37.0",
+      "name": "protobuf",
+      "version": "7.37.0",
+      "purl": "pkg:pypi/protobuf@7.37.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://developers.google.com/protocol-buffers/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/psd-tools@1.28.0",
+      "name": "psd-tools",
+      "version": "1.28.0",
+      "purl": "pkg:pypi/psd-tools@1.28.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "Python package for working with Adobe Photoshop PSD files"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/psutil@7.2.2",
+      "name": "psutil",
+      "version": "7.2.2",
+      "purl": "pkg:pypi/psutil@7.2.2",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "description": "Cross-platform lib for process and system monitoring.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/giampaolo/psutil"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/py7zr@1.1.4",
+      "name": "py7zr",
+      "version": "1.1.4",
+      "purl": "pkg:pypi/py7zr@1.1.4",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "description": "Pure python 7-zip library",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://py7zr.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pyarrow@26.0.1",
+      "name": "pyarrow",
+      "version": "26.0.1",
+      "purl": "pkg:pypi/pyarrow@26.0.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "description": "Python library for Apache Arrow",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://arrow.apache.org/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pybcj@1.0.8",
+      "name": "pybcj",
+      "version": "1.0.8",
+      "purl": "pkg:pypi/pybcj@1.0.8",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "description": "bcj filter library",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.org/project/pybcj"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pycparser@3.12",
+      "name": "pycparser",
+      "version": "3.12",
+      "purl": "pkg:pypi/pycparser@3.12",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "description": "C parser in Python",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/eliben/pycparser"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pycryptodomex@3.24.2",
+      "name": "pycryptodomex",
+      "version": "3.24.2",
+      "purl": "pkg:pypi/pycryptodomex@3.24.2",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-2-Clause"
+          }
+        }
+      ],
+      "description": "Cryptographic library for Python",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.pycryptodome.org"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pygments@2.21.0",
+      "name": "Pygments",
+      "version": "2.21.0",
+      "purl": "pkg:pypi/pygments@2.21.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-2-Clause"
+          }
+        }
+      ],
+      "description": "Pygments is a syntax highlighting package written in Python.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pygments.org"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pyinstaller@6.22.3",
+      "name": "pyinstaller",
+      "version": "6.22.3",
+      "purl": "pkg:pypi/pyinstaller@6.22.3",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "description": "PyInstaller bundles a Python application and all its dependencies into a single package.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pyinstaller.org"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pyinstaller-hooks-contrib@2026.11",
+      "name": "pyinstaller-hooks-contrib",
+      "version": "2026.11",
+      "purl": "pkg:pypi/pyinstaller-hooks-contrib@2026.11",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "description": "Community maintained hooks for PyInstaller",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/pyinstaller/pyinstaller-hooks-contrib"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pymupdf@2.3",
+      "name": "pymupdf",
+      "version": "2.3",
+      "purl": "pkg:pypi/pymupdf@2.3",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "AGPL-3.0-only"
+          }
+        }
+      ],
+      "description": "A high performance Python library for data extraction, analysis, conversion & manipulation of PDF (and other) documents.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pymupdf.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pymupdf4llm@2.3",
+      "name": "pymupdf4llm",
+      "version": "2.3",
+      "purl": "pkg:pypi/pymupdf4llm@2.3",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "AGPL-3.0-only"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pymupdf_layout@2.3",
+      "name": "pymupdf_layout",
+      "version": "2.3",
+      "purl": "pkg:pypi/pymupdf_layout@2.3",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "AGPL-3.0-only"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pyogrio@0.13.0",
+      "name": "pyogrio",
+      "version": "0.13.0",
+      "purl": "pkg:pypi/pyogrio@0.13.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "Vectorized spatial vector file format I/O using GDAL/OGR",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pyogrio.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pyparsing@3.3.4",
+      "name": "pyparsing",
+      "version": "3.3.4",
+      "purl": "pkg:pypi/pyparsing@3.3.4",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "pyparsing - Classes and methods to define and execute parsing grammars",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pyparsing-docs.readthedocs.io/en/latest/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pyppmd@1.3.3",
+      "name": "pyppmd",
+      "version": "1.3.3",
+      "purl": "pkg:pypi/pyppmd@1.3.3",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "description": "PPMd compression/decompression library",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/miurahr/pyppmd"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pyproj@3.8.0",
+      "name": "pyproj",
+      "version": "3.8.0",
+      "purl": "pkg:pypi/pyproj@3.8.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "Python interface to PROJ (cartographic projections and coordinate transformations library)",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/pyproj4/pyproj"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pyreadstat@1.3.8",
+      "name": "pyreadstat",
+      "version": "1.3.8",
+      "purl": "pkg:pypi/pyreadstat@1.3.8",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "description": "Reads and Writes SAS, SPSS and Stata files into/from pandas and polars data frames.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Roche/pyreadstat"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pyshp@3.2.0",
+      "name": "pyshp",
+      "version": "3.2.0",
+      "purl": "pkg:pypi/pyshp@3.2.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "Pure Python read/write support for ESRI Shapefile format",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/GeospatialPython/pyshp"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pyside6@6.12.1",
+      "name": "PySide6",
+      "version": "6.12.1",
+      "purl": "pkg:pypi/pyside6@6.12.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "LGPL-3.0-only"
+          }
+        }
+      ],
+      "description": "Python bindings for the Qt cross-platform application and UI framework",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pyside.org"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pyside6_addons@6.12.1",
+      "name": "PySide6_Addons",
+      "version": "6.12.1",
+      "purl": "pkg:pypi/pyside6_addons@6.12.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "LGPL-3.0-only"
+          }
+        }
+      ],
+      "description": "Python bindings for the Qt cross-platform application and UI framework (Addons)",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pyside.org"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pyside6_essentials@6.12.1",
+      "name": "PySide6_Essentials",
+      "version": "6.12.1",
+      "purl": "pkg:pypi/pyside6_essentials@6.12.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "LGPL-3.0-only"
+          }
+        }
+      ],
+      "description": "Python bindings for the Qt cross-platform application and UI framework (Essentials)",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pyside.org"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pyside6_pdf@6.12.1.140",
+      "name": "PySide6_Pdf",
+      "version": "6.12.1.140",
+      "purl": "pkg:pypi/pyside6_pdf@6.12.1.140",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "LGPL-3.0-only"
+          }
+        }
+      ],
+      "description": "Python bindings for the Qt cross-platform application and UI framework (Pdf)",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pyside.org"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pyside6_webengine@6.12.1.140",
+      "name": "PySide6_WebEngine",
+      "version": "6.12.1.140",
+      "purl": "pkg:pypi/pyside6_webengine@6.12.1.140",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "LGPL-3.0-only"
+          }
+        }
+      ],
+      "description": "Python bindings for the Qt cross-platform application and UI framework (WebEngine)",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pyside.org"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pytest@9.2.0",
+      "name": "pytest",
+      "version": "9.2.0",
+      "purl": "pkg:pypi/pytest@9.2.0",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "pytest: simple powerful testing with Python",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://docs.pytest.org/en/stable/changelog.html"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/python-dateutil@4.0.0",
+      "name": "python-dateutil",
+      "version": "4.0.0",
+      "purl": "pkg:pypi/python-dateutil@4.0.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "description": "Extensions to the standard Python datetime module",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/dateutil/dateutil"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/python-docx@1.2.0",
+      "name": "python-docx",
+      "version": "1.2.0",
+      "purl": "pkg:pypi/python-docx@1.2.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "Create, read, and update Microsoft Word .docx files.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/python-openxml/python-docx/blob/master/HISTORY.rst"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/python-magic-bin@0.4.14",
+      "name": "python-magic-bin",
+      "version": "0.4.14",
+      "purl": "pkg:pypi/python-magic-bin@0.4.14",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "File type identification using libmagic binary package",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://github.com/julian-r/python-magic"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/python-pptx@1.0.2",
+      "name": "python-pptx",
+      "version": "1.0.2",
+      "purl": "pkg:pypi/python-pptx@1.0.2",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "Create, read, and update PowerPoint 2007+ (.pptx) files.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/scanny/python-pptx/blob/master/HISTORY.rst"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pytz@2026.6",
+      "name": "pytz",
+      "version": "2026.6",
+      "purl": "pkg:pypi/pytz@2026.6",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "World timezone definitions, modern and historical",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://pythonhosted.org/pytz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pywin32@312",
+      "name": "pywin32",
+      "version": "312",
+      "purl": "pkg:pypi/pywin32@312",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "PSF-2.0"
+          }
+        }
+      ],
+      "description": "Python for Windows Extensions",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/mhammond/pywin32"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pywin32-ctypes@0.2.3",
+      "name": "pywin32-ctypes",
+      "version": "0.2.3",
+      "purl": "pkg:pypi/pywin32-ctypes@0.2.3",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "description": "A (partial) reimplementation of pywin32 using ctypes/cffi",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/enthought/pywin32-ctypes"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pyyaml@6.0.5",
+      "name": "PyYAML",
+      "version": "6.0.5",
+      "purl": "pkg:pypi/pyyaml@6.0.5",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "YAML parser and emitter for Python",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pyyaml.org/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pyzipper@0.4.0",
+      "name": "pyzipper",
+      "version": "0.4.0",
+      "purl": "pkg:pypi/pyzipper@0.4.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "AES encryption for zipfile.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/danifus/pyzipper"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/rarfile@4.5",
+      "name": "rarfile",
+      "version": "4.5",
+      "purl": "pkg:pypi/rarfile@4.5",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC"
+          }
+        }
+      ],
+      "description": "RAR archive reader for Python",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/markokr/rarfile"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/rawpy@0.28.0",
+      "name": "rawpy",
+      "version": "0.28.0",
+      "purl": "pkg:pypi/rawpy@0.28.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "RAW image processing for Python, a wrapper for libraw",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/letmaik/rawpy"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/referencing@0.37.0",
+      "name": "referencing",
+      "version": "0.37.0",
+      "purl": "pkg:pypi/referencing@0.37.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "JSON Referencing + Python",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://referencing.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/reportlab@5.1.3",
+      "name": "reportlab",
+      "version": "5.1.3",
+      "purl": "pkg:pypi/reportlab@5.1.3",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "description": "The Reportlab Toolkit",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.reportlab.com/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/rpds-py@2026.9.1",
+      "name": "rpds-py",
+      "version": "2026.9.1",
+      "purl": "pkg:pypi/rpds-py@2026.9.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "Python bindings to Rust's persistent data structures (rpds)",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://rpds.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/scipy@1.18.1",
+      "name": "scipy",
+      "version": "1.18.1",
+      "purl": "pkg:pypi/scipy@1.18.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "description": "Fundamental algorithms for scientific computing in Python",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://scipy.org/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/setuptools@84.2.1",
+      "name": "setuptools",
+      "version": "84.2.1",
+      "purl": "pkg:pypi/setuptools@84.2.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "Most extensible Python build backend with support for C/C++ extension modules",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/pypa/setuptools"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/shapely@2.2.0",
+      "name": "shapely",
+      "version": "2.2.0",
+      "purl": "pkg:pypi/shapely@2.2.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "description": "Manipulation and analysis of geometric objects",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://shapely.readthedocs.io/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/shiboken6@6.12.1",
+      "name": "shiboken6",
+      "version": "6.12.1",
+      "purl": "pkg:pypi/shiboken6@6.12.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "LGPL-3.0-only"
+          }
+        }
+      ],
+      "description": "Python/C++ bindings helper module",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pyside.org"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/six@1.17.0",
+      "name": "six",
+      "version": "1.17.0",
+      "purl": "pkg:pypi/six@1.17.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "Python 2 and 3 compatibility utilities",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/benjaminp/six"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/soupsieve@4.1.5",
+      "name": "soupsieve",
+      "version": "4.1.5",
+      "purl": "pkg:pypi/soupsieve@4.1.5",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "A modern CSS selector implementation for Beautiful Soup.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/facelessuser/soupsieve"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/striprtf@0.0.35",
+      "name": "striprtf",
+      "version": "0.0.35",
+      "purl": "pkg:pypi/striprtf@0.0.35",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "description": "A simple library to convert rtf to text",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/joshy/striprtf"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/svglib@2.6.0",
+      "name": "svglib",
+      "version": "2.6.0",
+      "purl": "pkg:pypi/svglib@2.6.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "LGPL-3.0-or-later"
+          }
+        }
+      ],
+      "description": "A pure-Python library for reading and converting SVG",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/deeplook/svglib"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/tabulate@0.10.0",
+      "name": "tabulate",
+      "version": "0.10.0",
+      "purl": "pkg:pypi/tabulate@0.10.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "Pretty-print tabular data",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/astanin/python-tabulate"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/texttable@1.7.5",
+      "name": "texttable",
+      "version": "1.7.5",
+      "purl": "pkg:pypi/texttable@1.7.5",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "module to create simple ASCII tables",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/foutaise/texttable/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/tinycss2@1.5.1",
+      "name": "tinycss2",
+      "version": "1.5.1",
+      "purl": "pkg:pypi/tinycss2@1.5.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "description": "A tiny CSS parser",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/Kozea/tinycss2/releases"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/toml@0.10.2",
+      "name": "toml",
+      "version": "0.10.2",
+      "purl": "pkg:pypi/toml@0.10.2",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "Python Library for Tom's Obvious, Minimal Language",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/uiri/toml"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/tomli_w@1.2.0",
+      "name": "tomli_w",
+      "version": "1.2.0",
+      "purl": "pkg:pypi/tomli_w@1.2.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "A lil' TOML writer",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/hukkin/tomli-w/blob/master/CHANGELOG.md"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/traitlets@5.16.1",
+      "name": "traitlets",
+      "version": "5.16.1",
+      "purl": "pkg:pypi/traitlets@5.16.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "description": "Traitlets Python configuration system",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/ipython/traitlets"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/trimesh@5.2.5",
+      "name": "trimesh",
+      "version": "5.2.5",
+      "purl": "pkg:pypi/trimesh@5.2.5",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "Import, export, process, analyze and view triangular meshes.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/mikedh/trimesh"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/typing_extensions@4.16.0",
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "purl": "pkg:pypi/typing_extensions@4.16.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "PSF-2.0"
+          }
+        }
+      ],
+      "description": "Backported and Experimental Type Hints for Python 3.9+",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/python/typing_extensions/issues"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/tzdata@2026.6",
+      "name": "tzdata",
+      "version": "2026.6",
+      "purl": "pkg:pypi/tzdata@2026.6",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "description": "Provider of IANA time zone data",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/python/tzdata"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/vobject@0.9.12",
+      "name": "vobject",
+      "version": "0.9.12",
+      "purl": "pkg:pypi/vobject@0.9.12",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "description": "A full-featured Python package for parsing and creating iCalendar and vCard files",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://py-vobject.github.io/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/webencodings@0.6.1",
+      "name": "webencodings",
+      "version": "0.6.1",
+      "purl": "pkg:pypi/webencodings@0.6.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "description": "Character encoding aliases for legacy web content",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/CourtBouillon/webencodings/releases"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/xlrd@2.0.2",
+      "name": "xlrd",
+      "version": "2.0.2",
+      "purl": "pkg:pypi/xlrd@2.0.2",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "description": "Library for developers to extract data from Microsoft Excel (tm) .xls spreadsheet files",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.python-excel.org/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/xlsxwriter@3.3.6",
+      "name": "xlsxwriter",
+      "version": "3.3.6",
+      "purl": "pkg:pypi/xlsxwriter@3.3.6",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-2-Clause"
+          }
+        }
+      ],
+      "description": "A Python module for creating Excel XLSX files.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/jmcnamara/XlsxWriter"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/xlwings@0.37.17",
+      "name": "xlwings",
+      "version": "0.37.17",
+      "purl": "pkg:pypi/xlwings@0.37.17",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "description": "Make Excel fly: Interact with Excel from Python and vice versa.",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.xlwings.org"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/xlwt@1.3.0",
+      "name": "xlwt",
+      "version": "1.3.0",
+      "purl": "pkg:pypi/xlwt@1.3.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "description": "Library to create spreadsheet files compatible with MS Excel 97/2000/XP/2003 XLS files, on any platform, with Python 2.6, 2.7, 3.3+",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.python-excel.org/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/zopfli@0.4.3",
+      "name": "zopfli",
+      "version": "0.4.3",
+      "purl": "pkg:pypi/zopfli@0.4.3",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "description": "Zopfli module for python",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/fonttools/py-zopfli"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "external:ffmpeg",
+      "name": "FFmpeg / FFprobe",
+      "version": "optional-external",
+      "scope": "optional",
+      "description": "Optional CLI audio/video engine detected at runtime (not bundled)",
+      "licenses": [
+        {
+          "expression": "LGPL-2.1-or-later OR GPL-2.0-or-later"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "external:7-zip",
+      "name": "7-Zip (7z)",
+      "version": "optional-external",
+      "scope": "optional",
+      "description": "Optional CLI archive engine with unRAR license restriction for RAR extraction (not bundled)",
+      "licenses": [
+        {
+          "license": {
+            "id": "LGPL-2.1-or-later"
+          }
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "external:libreoffice",
+      "name": "LibreOffice (soffice)",
+      "version": "optional-external",
+      "scope": "optional",
+      "description": "Optional CLI office/legacy document engine detected at runtime (not bundled)",
+      "licenses": [
+        {
+          "license": {
+            "id": "MPL-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "external:ghostscript",
+      "name": "Ghostscript (gs)",
+      "version": "optional-external",
+      "scope": "optional",
+      "description": "Optional CLI PostScript/EPS/PDF engine detected at runtime (not bundled)",
+      "licenses": [
+        {
+          "license": {
+            "id": "AGPL-3.0-only"
+          }
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "external:calibre",
+      "name": "Calibre (ebook-convert)",
+      "version": "optional-external",
+      "scope": "optional",
+      "description": "Optional CLI ebook engine detected at runtime (not bundled)",
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-3.0-or-later"
+          }
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "external:pandoc",
+      "name": "Pandoc",
+      "version": "optional-external",
+      "scope": "optional",
+      "description": "Optional CLI markup/document engine detected at runtime (not bundled)",
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-2.0-or-later"
+          }
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "external:inkscape",
+      "name": "Inkscape",
+      "version": "optional-external",
+      "scope": "optional",
+      "description": "Optional CLI vector engine detected at runtime (not bundled)",
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-2.0-or-later"
+          }
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "external:imagemagick",
+      "name": "ImageMagick (magick)",
+      "version": "optional-external",
+      "scope": "optional",
+      "description": "Optional CLI image/RAW engine detected at runtime (not bundled)",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    }
+  ]
+}

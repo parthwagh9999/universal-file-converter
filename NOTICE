@@ -1,0 +1,54 @@
+Universal File Converter
+Copyright (C) 2026 Universal File Converter Contributors
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU Affero General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU Affero General Public License for more details.
+
+You should have received a copy of the GNU Affero General Public License
+along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
+----------------------------------------------------------------------
+THIRD-PARTY NOTICES AND LICENSE DISCLOSURES
+----------------------------------------------------------------------
+
+1. PySide6 / Qt 6 (LGPL-3.0-only)
+   This application uses PySide6 and Qt 6 shared libraries under the GNU Lesser
+   General Public License v3.0 (LGPL-3.0). In packaged distributions, Qt
+   libraries are dynamically linked so users can inspect or replace them in
+   accordance with LGPL-3.0 Section 4.
+
+2. PyMuPDF / MuPDF (AGPL-3.0-only or Artifex Commercial License)
+   PDF, XPS, OXPS, and vector rendering/inspection modules may utilize PyMuPDF,
+   which is licensed under GNU AGPL-3.0 unless a separate commercial license
+   has been obtained from Artifex Software, Inc. Under AGPL-3.0 Section 13,
+   any modified version exposed over a computer network must offer the
+   Corresponding Source to network users.
+
+3. Other Copyleft & MPL Components
+   - EbookLib (AGPL-3.0-or-later)
+   - pillow-jxl-plugin (GPL-3.0-or-later)
+   - mutagen (GPL-2.0-or-later)
+   - svglib (LGPL-3.0-or-later)
+   - py7zr, inflate64, pybcj, pyppmd, multivolumefile (LGPL-2.1-or-later)
+   - pikepdf / QPDF bindings (MPL-2.0)
+   - certifi (MPL-2.0)
+
+4. Permissive & Apache Components
+   Includes components licensed under MIT, BSD-2-Clause, BSD-3-Clause, HPND,
+   0BSD, ISC, PSF-2.0, and Apache-2.0 (including pyarrow, cryptography,
+   pillow-heif, vobject, odfpy). See THIRD_PARTY_LICENSES.md and SBOM.json for
+   the complete pinned inventory.
+
+5. Optional External Command-Line Engines (Not Bundled)
+   When present on the user's system, the application may invoke FFmpeg/FFprobe
+   (LGPL-2.1+ or GPL-2+/GPL-3+), 7-Zip (LGPL-2.1+ with unRAR license
+   restriction), Ghostscript (AGPL-3.0), LibreOffice (MPL-2.0), Calibre
+   (GPL-3.0+), Pandoc (GPL-2.0+), Inkscape (GPL-2.0+), or ImageMagick
+   (Apache-2.0) as isolated subprocesses.
