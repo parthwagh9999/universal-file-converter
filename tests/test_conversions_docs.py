@@ -77,25 +77,20 @@ def test_docx_odt_rtf_md_html_conversions(
     out_dir = tmp_path / "doc_out"
 
     # DOCX -> PDF, TXT, HTML, ODT (explicit substitute allowed on headless Linux/macOS without Calibri/Cambria)
-    pdf_from_docx = _assert_converted(
-        orch,
-        docs["docx"],
-        "pdf",
-        out_dir,
-        opts=ConversionOptions(
-            font_missing_action=FontMissingAction.EXPLICIT_SUBSTITUTE,
-            font_substitutions={"Calibri": "sans-serif", "Cambria": "serif"},
-        ),
+    docx_opts = ConversionOptions(
+        font_missing_action=FontMissingAction.EXPLICIT_SUBSTITUTE,
+        font_substitutions={"Calibri": "sans-serif", "Cambria": "serif"},
     )
+    pdf_from_docx = _assert_converted(orch, docs["docx"], "pdf", out_dir, opts=docx_opts)
     with pymupdf.open(str(pdf_from_docx)) as pdf:
         assert pdf.page_count >= 1
         text = "\n".join(page.get_text() for page in pdf)
         assert "Universal File Converter DOCX" in text
 
-    txt_from_docx = _assert_converted(orch, docs["docx"], "txt", out_dir)
+    txt_from_docx = _assert_converted(orch, docs["docx"], "txt", out_dir, opts=docx_opts)
     assert "Verified" in txt_from_docx.read_text(encoding="utf-8")
 
-    odt_from_docx = _assert_converted(orch, docs["docx"], "odt", out_dir)
+    odt_from_docx = _assert_converted(orch, docs["docx"], "odt", out_dir, opts=docx_opts)
     assert zipfile.is_zipfile(odt_from_docx)
 
     # ODT -> TXT, PDF, DOCX
