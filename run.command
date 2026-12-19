@@ -116,7 +116,7 @@ if [[ "$NEEDS_INSTALL" -eq 1 ]]; then
         log_error "requirements.txt not found and core dependencies are missing."
         exit 1
     fi
-    if "$VENV_PY" -c 'import importlib.metadata as m, pathlib, sys; b=pathlib.Path(sys.argv[1]).read_bytes(); txt=b.decode("utf-16") if b[:2] in (b"\xff\xfe",b"\xfe\xff") else b.decode("utf-8-sig"); [sys.exit(1) for l in txt.splitlines() if "==" in l.split("#",1)[0] and m.version(l.split("#",1)[0].split("==",1)[0].strip()) != l.split("#",1)[0].split("==",1)[1].strip()]' "$REQ_FILE" >/dev/null 2>&1 && "$VENV_PY" -c 'import PySide6, PIL, pymupdf, pikepdf, pandas' >/dev/null 2>&1; then
+    if "$VENV_PY" -c 'import importlib.metadata as m, pathlib, sys; from packaging.requirements import Requirement; b=pathlib.Path(sys.argv[1]).read_bytes(); txt=b.decode("utf-16") if b[:2] in (b"\xff\xfe",b"\xfe\xff") else b.decode("utf-8-sig"); reqs=[Requirement(l.strip()) for l in txt.splitlines() if l.strip() and not l.strip().startswith(("#","-"))]; [sys.exit(1) for r in reqs if (not r.marker or r.marker.evaluate()) and not r.specifier.contains(m.version(r.name), prereleases=True)]' "$REQ_FILE" >/dev/null 2>&1 && "$VENV_PY" -c 'import PySide6, PIL, pymupdf, pikepdf, pandas' >/dev/null 2>&1; then
         [[ -n "${REQ_HASH:-}" ]] && printf '%s\n' "$REQ_HASH" > "$STAMP_FILE"
         NEEDS_INSTALL=0
     fi

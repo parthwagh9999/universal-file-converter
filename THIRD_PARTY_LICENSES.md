@@ -18,7 +18,7 @@ For legal compatibility analysis (including `PyMuPDF` AGPL-3.0, `PySide6` LGPL-3
 | `pikepdf` | 10.18.5 | `MPL-2.0` | Compatible with Larger Works under AGPL-3.0 |
 | `pyinstaller` (dev/build tool only) | 6.22.3 | `GPL-2.0-or-later` + Bootloader Exception | Build-time packager only |
 
-## Complete Python Dependency Inventory (124 Packages)
+## Complete Python Dependency Inventory (122 Packages)
 
 | Package | Version | SPDX / License | Details |
 | --- | --- | --- | --- |
@@ -110,7 +110,6 @@ For legal compatibility analysis (including `PyMuPDF` AGPL-3.0, `PySide6` LGPL-3
 | `pytest` | `9.2.0` | `MIT` | MIT |
 | `python-dateutil` | `4.0.0` | `Apache-2.0` | Dual License: Apache-2.0 OR BSD-3-Clause |
 | `python-docx` | `1.2.0` | `MIT` | MIT License |
-| `python-magic-bin` | `0.4.14` | `MIT` | MIT License (bundles libmagic BSD-2-Clause DLL on Windows) |
 | `python-pptx` | `1.0.2` | `MIT` | MIT License |
 | `pytz` | `2026.6` | `MIT` | MIT |
 | `pywin32` | `312` | `PSF-2.0` | Python Software Foundation License |
@@ -143,7 +142,6 @@ For legal compatibility analysis (including `PyMuPDF` AGPL-3.0, `PySide6` LGPL-3
 | `webencodings` | `0.6.1` | `BSD-3-Clause` | BSD License |
 | `xlrd` | `2.0.2` | `BSD-3-Clause` | BSD-3-Clause |
 | `xlsxwriter` | `3.3.6` | `BSD-2-Clause` | BSD-2-Clause |
-| `xlwings` | `0.37.17` | `BSD-3-Clause` | BSD-3-Clause |
 | `xlwt` | `1.3.0` | `BSD-3-Clause` | BSD-3-Clause |
 | `zopfli` | `0.4.3` | `Apache-2.0` | Apache-2.0 |
 

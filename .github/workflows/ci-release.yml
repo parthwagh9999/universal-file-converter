@@ -34,12 +34,12 @@ jobs:
         if: runner.os == 'Linux'
         run: |
           sudo apt-get update
-          sudo apt-get install -y libxcb-cursor0 libegl1 libgl1 libxkbcommon-x11-0 ffmpeg p7zip-full
+          sudo apt-get install -y libxcb-cursor0 libegl1 libgl1 libxkbcommon-x11-0 libdbus-1-3 libfontconfig1 libxcb-icccm4 libxcb-image0 libxcb-keysyms1 libxcb-render-util0 ffmpeg p7zip-full
 
       - name: Install macOS optional media/archive tools
         if: runner.os == 'macOS'
         run: |
-          brew install ffmpeg p7zip
+          brew install ffmpeg sevenzip
 
       - name: Install Windows optional media/archive tools
         if: runner.os == 'Windows'
@@ -99,7 +99,7 @@ jobs:
         if: runner.os == 'Linux'
         run: |
           sudo apt-get update
-          sudo apt-get install -y libxcb-cursor0 libegl1 libgl1 libxkbcommon-x11-0
+          sudo apt-get install -y libxcb-cursor0 libegl1 libgl1 libxkbcommon-x11-0 libdbus-1-3 libfontconfig1 libxcb-icccm4 libxcb-image0 libxcb-keysyms1 libxcb-render-util0
 
       - name: Install pinned Python dependencies
         run: |

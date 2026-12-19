@@ -94,8 +94,8 @@ if not exist "%REQ_FILE%" (
     exit /b 1
 )
 
-REM Offline check: if all pinned requirements already match .venv and import cleanly, skip pip
-"%VENV_PY%" -c "import importlib.metadata as m, pathlib; b=pathlib.Path(r'%REQ_FILE%').read_bytes(); txt=b.decode('utf-16') if b[:2] in (b'\xff\xfe',b'\xfe\xff') else b.decode('utf-8-sig'); [exit(1) for l in txt.splitlines() if '==' in l.split('#',1)[0] and m.version(l.split('#',1)[0].split('==',1)[0].strip()) != l.split('#',1)[0].split('==',1)[1].strip()]" >nul 2>&1
+REM Offline check: if all active pinned requirements match .venv (PEP 508 marker aware) and import cleanly, skip pip
+"%VENV_PY%" -c "import importlib.metadata as m, pathlib, sys; from packaging.requirements import Requirement; b=pathlib.Path(sys.argv[1]).read_bytes(); txt=b.decode('utf-16') if b[:2] in (b'\xff\xfe',b'\xfe\xff') else b.decode('utf-8-sig'); reqs=[Requirement(l.strip()) for l in txt.splitlines() if l.strip() and not l.strip().startswith(('#','-'))]; [sys.exit(1) for r in reqs if (not r.marker or r.marker.evaluate()) and not r.specifier.contains(m.version(r.name), prereleases=True)]" "%REQ_FILE%" >nul 2>&1
 if errorlevel 1 goto :run_pip
 "%VENV_PY%" -c "import PySide6, PIL, pymupdf, pikepdf, pandas" >nul 2>&1
 if errorlevel 1 goto :run_pip

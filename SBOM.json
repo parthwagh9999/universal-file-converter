@@ -1942,28 +1942,6 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:pypi/python-magic-bin@0.4.14",
-      "name": "python-magic-bin",
-      "version": "0.4.14",
-      "purl": "pkg:pypi/python-magic-bin@0.4.14",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "description": "File type identification using libmagic binary package",
-      "externalReferences": [
-        {
-          "type": "website",
-          "url": "http://github.com/julian-r/python-magic"
-        }
-      ]
-    },
-    {
-      "type": "library",
       "bom-ref": "pkg:pypi/python-pptx@1.0.2",
       "name": "python-pptx",
       "version": "1.0.2",
@@ -2663,28 +2641,6 @@
         {
           "type": "website",
           "url": "https://github.com/jmcnamara/XlsxWriter"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:pypi/xlwings@0.37.17",
-      "name": "xlwings",
-      "version": "0.37.17",
-      "purl": "pkg:pypi/xlwings@0.37.17",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "id": "BSD-3-Clause"
-          }
-        }
-      ],
-      "description": "Make Excel fly: Interact with Excel from Python and vice versa.",
-      "externalReferences": [
-        {
-          "type": "website",
-          "url": "https://www.xlwings.org"
         }
       ]
     },

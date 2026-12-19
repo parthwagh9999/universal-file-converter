@@ -100,7 +100,7 @@ Installing optional system tools unlocks additional codecs, legacy formats, and 
 | Tool | Unlocks / Enhances | Windows Install | Linux Install | macOS Install |
 | --- | --- | --- | --- | --- |
 | **FFmpeg / FFprobe** | Full audio/video remuxing, transcoding, stream copy, subtitle muxing | `winget install Gyan.FFmpeg` | `sudo apt install ffmpeg` | `brew install ffmpeg` |
-| **7-Zip (`7z`)** | `.7z`, `.cab`, `.iso`, `.wim`, `.rar` extraction | `winget install 7zip.7zip` | `sudo apt install p7zip-full` | `brew install p7zip` |
+| **7-Zip (`7z` / `7zz`)** | `.7z`, `.cab`, `.iso`, `.wim`, `.rar` extraction | `winget install 7zip.7zip` | `sudo apt install p7zip-full` | `brew install sevenzip` |
 | **LibreOffice (`soffice`)** | Legacy `.doc`, `.xls`, `.ppt`, `.rtf`, `.wpd`, `.odt`->`.pdf`/`.docx` | `winget install TheDocumentFoundation.LibreOffice` | `sudo apt install libreoffice` | `brew install --cask libreoffice` |
 | **Ghostscript (`gs`)** | `.ps`, `.eps`, PDF/A & PDF optimization | `winget install ArtifexSoftware.Ghostscript` | `sudo apt install ghostscript` | `brew install ghostscript` |
 | **Pandoc** | `.md`, `.rst`, `.tex`, `.adoc`, `.docx`, `.epub` | `winget install JohnMacFarlane.Pandoc` | `sudo apt install pandoc` | `brew install pandoc` |
