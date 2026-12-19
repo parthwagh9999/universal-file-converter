@@ -348,3 +348,23 @@ def test_non_english_pdf_to_docx_odt_rtf_font_and_unicode_fidelity(
     assert res_rtf.success is True and res_rtf.output_path is not None
     rtf_bytes = res_rtf.output_path.read_text(encoding="ascii", errors="replace")
     assert "\\fonttbl" in rtf_bytes and "\\u" in rtf_bytes
+
+    # Also verify PyMuPDF's built-in shaped Noto Serif Devanagari OTF path (used on Linux/macOS CI)
+    shaped_pdf = tmp_path / "shaped_hi_ci.pdf"
+    sdoc = pymupdf.open()
+    spg = sdoc.new_page()
+    spg.insert_htmlbox((50, 50, 520, 350), f"<p>{hindi_conjuncts}</p>")
+    sdoc.save(str(shaped_pdf))
+    sdoc.close()
+
+    shaped_res = orch.convert(
+        shaped_pdf,
+        "docx",
+        out_dir / "shaped",
+        options=ConversionOptions(font_missing_action=FontMissingAction.EXPLICIT_SUBSTITUTE),
+    )
+    assert shaped_res.success is True and shaped_res.output_path is not None
+    s_doc = docx.Document(str(shaped_res.output_path))
+    s_text = "\n".join(p.text for p in s_doc.paragraphs)
+    assert "\ufffd" not in s_text
+    assert "स्वास्थ्य और शिक्षा महत्वपूर्ण हैं" in s_text

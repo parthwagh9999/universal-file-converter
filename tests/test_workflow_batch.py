@@ -394,7 +394,9 @@ def test_engine_manager_shared_caches_probes_and_resolves_scoop_shim(
     finally:
         EngineManager.clear_cache()
 
-    # Scoop .shim resolution returns real underlying .exe
+    import sys
+
+    # Scoop .shim resolution returns real underlying .exe (Windows-only behavior)
     shim_dir = tmp_path / "shims"
     real_dir = tmp_path / "apps" / "tool" / "current"
     shim_dir.mkdir(parents=True)
@@ -405,7 +407,10 @@ def test_engine_manager_shared_caches_probes_and_resolves_scoop_shim(
     real_exe.write_bytes(b"MZreal")
     (shim_dir / "mytool.shim").write_text(f'path = "{real_exe}"\nargs = \n', encoding="utf-8")
 
-    assert _resolve_windows_shim(shim_exe) == real_exe.resolve()
+    if sys.platform == "win32":
+        assert _resolve_windows_shim(shim_exe) == real_exe.resolve()
+    else:
+        assert _resolve_windows_shim(shim_exe) == shim_exe
 
     # On this system, 7z should resolve directly to the real 7z.exe, not scoop\shims\7z.exe
     sevenz = EngineManager.shared().get_executable("7z")

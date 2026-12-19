@@ -92,6 +92,8 @@ def normalize_pdf_text(text: str) -> str:
     """Normalize extracted PDF text without mangling Indic conjuncts, ZWJ/ZWNJ, or CJK.
 
     - Converts NBSP (U+00A0) word separators to regular ASCII space.
+    - Strips stray spaces immediately preceding Unicode combining marks (Mn/Mc),
+      such as PyMuPDF's synthetic space before reordered Devanagari pre-base ि (U+093F).
     - Expands Latin presentation ligatures (U+FB00..U+FB06) and Arabic Presentation
       Forms (U+FB50..U+FDFF, U+FE70..U+FEFF) back to canonical Unicode letters.
     - Applies Unicode NFC (never NFKD/global NFKC) so Devanagari/Indic vowel signs,
@@ -101,16 +103,17 @@ def normalize_pdf_text(text: str) -> str:
         return ""
     text = text.replace("\xa0", " ")
     out: list[str] = []
-    changed = False
     for ch in text:
         cp = ord(ch)
         if 0xFB00 <= cp <= 0xFB06 or 0xFB50 <= cp <= 0xFDFF or 0xFE70 <= cp <= 0xFEFF:
             out.append(unicodedata.normalize("NFKC", ch))
-            changed = True
+        elif unicodedata.category(ch) in {"Mn", "Mc"}:
+            while out and out[-1] == " ":
+                out.pop()
+            out.append(ch)
         else:
             out.append(ch)
-    cleaned = "".join(out) if changed else text
-    return unicodedata.normalize("NFC", cleaned)
+    return unicodedata.normalize("NFC", "".join(out))
 
 
 @lru_cache(maxsize=64)
@@ -147,8 +150,35 @@ def _extract_family_name_from_tt(tt: TTFont) -> str | None:
     return None
 
 
+_ADOBE_UNI_SEQ_RE = re.compile(r"^uni((?:[0-9A-Fa-f]{4})+)$")
+_ADOBE_U_CODE_RE = re.compile(r"^u([0-9A-Fa-f]{4,6})$")
+
+
+def _decode_adobe_glyph_name(gname: str) -> str | None:
+    """Decode Adobe glyph names (uni093F.05, uni09480902, u1F600) into Unicode text."""
+    if not gname or gname == ".notdef":
+        return None
+    base = gname.split(".", 1)[0]
+    m_uni = _ADOBE_UNI_SEQ_RE.match(base)
+    if m_uni:
+        hex_seq = m_uni.group(1)
+        chars: list[str] = []
+        for idx in range(0, len(hex_seq), 4):
+            cp = int(hex_seq[idx : idx + 4], 16)
+            if 0xD800 <= cp <= 0xDFFF or cp == 0:
+                return None
+            chars.append(chr(cp))
+        return "".join(chars)
+    m_u = _ADOBE_U_CODE_RE.match(base)
+    if m_u:
+        cp = int(m_u.group(1), 16)
+        if 0 < cp <= 0x10FFFF and not (0xD800 <= cp <= 0xDFFF):
+            return chr(cp)
+    return None
+
+
 def _build_gid_to_unicode_from_bytes(font_bytes: bytes) -> dict[int, str]:
-    """Build GID -> Unicode string map using cmap + multi-pass GSUB reverse expansion."""
+    """Build GID -> Unicode string map using cmap, Adobe glyph names, and multi-pass GSUB expansion."""
     mapping: dict[int, str] = {}
     try:
         with TTFont(io.BytesIO(font_bytes), lazy=False) as tt:
@@ -159,6 +189,13 @@ def _build_gid_to_unicode_from_bytes(font_bytes: bytes) -> dict[int, str]:
             for cp, gname in cmap.items():
                 if gname not in g_to_str:
                     g_to_str[gname] = chr(cp)
+
+            # Decode Adobe uniXXXX / uniXXXXYYYY / uXXXXX glyph names (ignoring .variant suffix)
+            for gname in gorder:
+                if gname not in g_to_str:
+                    decoded = _decode_adobe_glyph_name(gname)
+                    if decoded:
+                        g_to_str[gname] = decoded
 
             gsub = tt.get("GSUB")
             if gsub and gsub.table and gsub.table.LookupList:
@@ -172,6 +209,10 @@ def _build_gid_to_unicode_from_bytes(font_bytes: bytes) -> dict[int, str]:
                                     if isinstance(out_g, str) and out_g not in g_to_str and in_g in g_to_str:
                                         g_to_str[out_g] = g_to_str[in_g]
                                         changed = True
+                                    elif isinstance(out_g, (list, tuple)) and in_g not in g_to_str:
+                                        if out_g and all(isinstance(c, str) and c in g_to_str for c in out_g):
+                                            g_to_str[in_g] = "".join(g_to_str[c] for c in out_g)
+                                            changed = True
                             if hasattr(sub, "ligatures") and isinstance(sub.ligatures, dict):
                                 for first_g, lig_list in sub.ligatures.items():
                                     if first_g not in g_to_str:
@@ -321,60 +362,29 @@ def extract_pdf_page_dict_clean(
 
     recovered_queue: list[str | None] = []
     if has_fffd:
-        r_clean_flags = clean_flags | pymupdf.TEXT_INHIBIT_SPACES
-        r_gid_flags = (
-            pymupdf.TEXTFLAGS_RAWDICT
-            & ~pymupdf.TEXT_PRESERVE_LIGATURES
-        ) | pymupdf.TEXT_USE_GID_FOR_UNKNOWN_UNICODE | pymupdf.TEXT_INHIBIT_SPACES
-        r_clean = page.get_text("rawdict", flags=r_clean_flags)
-        r_gid = page.get_text("rawdict", flags=r_gid_flags)
+        trace_fffd: list[tuple[str, int, tuple[float, float] | None]] = []
+        for tspan in page.get_texttrace():
+            tfont = tspan.get("font", "") or ""
+            for ch_entry in tspan.get("chars", []):
+                if ch_entry and ch_entry[0] == 0xFFFD:
+                    gid_val = int(ch_entry[1])
+                    origin = ch_entry[2] if len(ch_entry) > 2 else None
+                    trace_fffd.append((tfont, gid_val, origin))
 
-        clean_chars = [
-            (sp.get("font", ""), ch)
-            for b in r_clean.get("blocks", [])
-            if b.get("type") == 0
-            for l in b.get("lines", [])
-            for sp in l.get("spans", [])
-            for ch in sp.get("chars", [])
-        ]
-        gid_chars = [
-            ch
-            for b in r_gid.get("blocks", [])
-            if b.get("type") == 0
-            for l in b.get("lines", [])
-            for sp in l.get("spans", [])
-            for ch in sp.get("chars", [])
-        ]
-        gid_by_origin = {
-            (round(ch["origin"][0], 2), round(ch["origin"][1], 2)): ord(ch["c"])
-            for ch in gid_chars
-            if ch.get("c")
-        }
-
-        for idx_c, (raw_font, ch_obj) in enumerate(clean_chars):
-            if ch_obj.get("c") != "\ufffd":
-                continue
-            gid_val: int | None = None
-            if len(clean_chars) == len(gid_chars) and gid_chars[idx_c].get("c"):
-                gid_val = ord(gid_chars[idx_c]["c"])
-            else:
-                orig = ch_obj.get("origin")
-                if orig:
-                    gid_val = gid_by_origin.get((round(orig[0], 2), round(orig[1], 2)))
-
+        for raw_font, gid_val, _origin in trace_fffd:
             rec_str: str | None = None
-            if gid_val is not None:
-                xref = _lookup_font_xref(raw_font, font_xrefs)
-                if xref > 0 and xref not in gid_cache:
-                    try:
-                        _, fext, _, fbytes = pdf_doc.extract_font(xref)
-                        gid_cache[xref] = (
-                            _build_gid_to_unicode_from_bytes(fbytes)
-                            if fbytes and fext in {"ttf", "otf"}
-                            else {}
-                        )
-                    except Exception:
-                        gid_cache[xref] = {}
+            xref = _lookup_font_xref(raw_font, font_xrefs)
+            if xref > 0 and xref not in gid_cache:
+                try:
+                    _, fext, _, fbytes = pdf_doc.extract_font(xref)
+                    gid_cache[xref] = (
+                        _build_gid_to_unicode_from_bytes(fbytes)
+                        if fbytes and fext in {"ttf", "otf"}
+                        else {}
+                    )
+                except Exception:
+                    gid_cache[xref] = {}
+            if xref > 0:
                 rec_str = gid_cache.get(xref, {}).get(gid_val)
             recovered_queue.append(rec_str)
 
@@ -1405,7 +1415,7 @@ def extract_pdf_like_text(
                     if blk.get("type") != 0:
                         continue
                     for ln in blk.get("lines", []):
-                        line_str = "".join(sp.get("text", "") for sp in ln.get("spans", []))
+                        line_str = normalize_pdf_text("".join(sp.get("text", "") for sp in ln.get("spans", [])))
                         if line_str.strip():
                             page_lines.append(line_str.rstrip())
                 if page_lines:

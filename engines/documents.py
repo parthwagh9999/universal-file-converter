@@ -15,6 +15,7 @@ import re
 import shutil
 import struct
 import threading
+import unicodedata
 import zipfile
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -2072,6 +2073,13 @@ def convert_document(
                                 st = sp.get("text", "")
                                 if not st:
                                     continue
+                                if st[0] and unicodedata.category(st[0]) in {"Mn", "Mc"}:
+                                    while runs and runs[-1].text.endswith((" ", "\xa0")):
+                                        runs[-1].text = runs[-1].text[:-1]
+                                        if not runs[-1].text:
+                                            runs.pop()
+                                    if not st.strip():
+                                        continue
                                 sz = float(sp.get("size", body_sz))
                                 max_sz = max(max_sz, sz)
                                 flags = int(sp.get("flags", 0))

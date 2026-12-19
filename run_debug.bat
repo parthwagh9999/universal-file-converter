@@ -27,11 +27,12 @@ REM ----------------------------------------------------------------------------
 REM 1. Locate Python 3.12+
 REM ----------------------------------------------------------------------------
 set "SYS_PY="
-if exist "%VENV_PY%" (
-    "%VENV_PY%" -c "import sys; sys.exit(0 if sys.version_info >= (3, 12) else 1)" >nul 2>&1
-    if not errorlevel 1 set "SYS_PY=%VENV_PY%"
-)
+if not exist "%VENV_PY%" goto :find_sys_py
+"%VENV_PY%" -c "import sys; sys.exit(0 if sys.version_info >= (3, 12) else 1)" >nul 2>&1
+if not errorlevel 1 set "SYS_PY=%VENV_PY%"
 if defined SYS_PY goto :venv_ready
+
+:find_sys_py
 
 for %%C in ("py -3.13" "py -3.12" "py -3" "python" "python3") do call :try_python %%C
 if defined SYS_PY goto :venv_ready

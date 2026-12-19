@@ -41,11 +41,12 @@ REM 1. Full Setup / First-Run Check: Locate existing .venv or Python 3.12+
 REM ----------------------------------------------------------------------------
 :full_check
 set "SYS_PY="
-if exist "%VENV_PY%" (
-    "%VENV_PY%" -c "import sys; sys.exit(0 if sys.version_info >= (3, 12) else 1)" >nul 2>&1
-    if not errorlevel 1 set "SYS_PY=%VENV_PY%"
-)
+if not exist "%VENV_PY%" goto :find_sys_py
+"%VENV_PY%" -c "import sys; sys.exit(0 if sys.version_info >= (3, 12) else 1)" >nul 2>&1
+if not errorlevel 1 set "SYS_PY=%VENV_PY%"
 if defined SYS_PY goto :venv_check
+
+:find_sys_py
 
 for %%C in ("py -3.13" "py -3.12" "py -3" "python" "python3") do call :try_python %%C
 if defined SYS_PY goto :venv_check
@@ -78,11 +79,12 @@ set "NEEDS_INSTALL=0"
 set "REQ_SIG="
 set "OLD_SIG="
 
-if exist "%REQ_FILE%" (
-    for %%A in ("%REQ_FILE%") do set "REQ_SIG=%%~tA_%%~zA"
-    if exist "%STAMP_FILE%" set /p OLD_SIG=<"%STAMP_FILE%"
-    if not "!REQ_SIG!"=="!OLD_SIG!" set "NEEDS_INSTALL=1"
-)
+if not exist "%REQ_FILE%" goto :check_core_imports
+for %%A in ("%REQ_FILE%") do set "REQ_SIG=%%~tA_%%~zA"
+if exist "%STAMP_FILE%" set /p OLD_SIG=<"%STAMP_FILE%"
+if not "!REQ_SIG!"=="!OLD_SIG!" set "NEEDS_INSTALL=1"
+
+:check_core_imports
 
 "%VENV_PY%" -c "import PySide6, PIL, pymupdf, pikepdf, pandas" >nul 2>&1
 if errorlevel 1 set "NEEDS_INSTALL=1"

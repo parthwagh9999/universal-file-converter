@@ -12,7 +12,7 @@ import pymupdf
 import pytest
 
 from app.config import AppConfig
-from core.models import ConversionOptions, ConversionStatus
+from core.models import ConversionOptions, ConversionStatus, FontMissingAction
 from core.orchestrator import ConversionOrchestrator
 
 
@@ -76,8 +76,14 @@ def test_docx_odt_rtf_md_html_conversions(
     docs = fixtures_manifest["docs"]
     out_dir = tmp_path / "doc_out"
 
-    # DOCX -> PDF, TXT, HTML, ODT
-    pdf_from_docx = _assert_converted(orch, docs["docx"], "pdf", out_dir)
+    # DOCX -> PDF, TXT, HTML, ODT (explicit substitute allowed on headless Linux/macOS without Calibri/Cambria)
+    pdf_from_docx = _assert_converted(
+        orch,
+        docs["docx"],
+        "pdf",
+        out_dir,
+        opts=ConversionOptions(font_missing_action=FontMissingAction.EXPLICIT_SUBSTITUTE),
+    )
     with pymupdf.open(str(pdf_from_docx)) as pdf:
         assert pdf.page_count >= 1
         text = "\n".join(page.get_text() for page in pdf)
