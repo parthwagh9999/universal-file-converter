@@ -82,7 +82,10 @@ def test_docx_odt_rtf_md_html_conversions(
         docs["docx"],
         "pdf",
         out_dir,
-        opts=ConversionOptions(font_missing_action=FontMissingAction.EXPLICIT_SUBSTITUTE),
+        opts=ConversionOptions(
+            font_missing_action=FontMissingAction.EXPLICIT_SUBSTITUTE,
+            font_substitutions={"Calibri": "sans-serif", "Cambria": "serif"},
+        ),
     )
     with pymupdf.open(str(pdf_from_docx)) as pdf:
         assert pdf.page_count >= 1
